@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Àdùn Kitchen — Fine Nigerian Dining</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google Fonts: Playfair Display (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Lucide icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#hero" class="nav__logo">
+        <span class="nav__logo-icon">✦</span>
+        Kitchen
+      </a>
+
+      <!-- Desktop nav links -->
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#dishes" class="nav__link">Signature</a></li>
+        <li><a href="#menu" class="nav__link">Menu</a></li>
+        <li><a href="#hours" class="nav__link">Hours</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li>
+          <a href="#reservation" class="btn btn--nav">Book a Table</a>
+        </li>
+      </ul>
+
+      <!-- Hamburger button (mobile) -->
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile drawer overlay -->
+  <div class="nav__overlay" id="nav-overlay"></div>
+
+  <main>
+
+    <!-- ============================================================
+         HERO SECTION
+    ============================================================ -->
+    <section class="hero" id="hero" aria-label="Hero">
+      <!-- Background image — replace src with your own -->
+      <div class="hero__bg">
+        <img
+          src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600&auto=format&fit=crop&q=80"
+          alt="Delicious Nigerian cuisine spread"
+          class="hero__img"
+        />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="hero__content container">
+        <p class="hero__eyebrow reveal">Fine Nigerian Dining · Lagos</p>
+        <h1 class="hero__title reveal reveal--delay-1">
+          Where Every Bite<br />
+          <em>Tells a Story</em>
+        </h1>
+        <p class="hero__subtitle reveal reveal--delay-2">
+          Authentic flavours, reimagined with elegance. <br class="hide-mobile"/>
+          A dining experience crafted for those who love great food.
+        </p>
+        <div class="hero__actions reveal reveal--delay-3">
+          <a href="#reservation" class="btn btn--primary">
+            <i data-lucide="calendar-days"></i> Book a Table
+          </a>
+          <a href="#menu" class="btn btn--ghost">
+            <i data-lucide="utensils"></i> View Menu
+          </a>
+        </div>
+      </div>
+
+      <!-- Decorative scroll indicator -->
+      <div class="hero__scroll-indicator" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT SECTION
+    ============================================================ -->
+    <section class="about section" id="about" aria-label="About the restaurant">
+      <div class="container about__grid">
+
+        <div class="about__image-wrap reveal">
+          <img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&auto=format&fit=crop&q=80"
+            alt="Inside Àdùn Kitchen dining room"
+            class="about__img"
+          />
+          <div class="about__img-badge">
+            <span class="about__img-badge-year">Est.</span>
+            <span class="about__img-badge-num">2015</span>
+          </div>
+        </div>
+
+        <div class="about__content reveal reveal--delay-1">
+          <p class="section__eyebrow">Our Story</p>
+          <h2 class="section__title">
+            A Passion for <em>Authentic</em><br/>Nigerian Flavour
+          </h2>
+          <p class="about__text">
+            At Àdùn Kitchen, we believe food is more than sustenance — it is culture, memory, and celebration. 
+            Founded in the heart of Lagos, we have spent nearly a decade perfecting the art of Nigerian cuisine, 
+            blending time-honoured recipes with modern culinary technique.
+          </p>
+          <p class="about__text">
+            Every dish leaves our kitchen with one goal: to delight. From the smoky depth of our Ofada sauce 
+            to the vibrant warmth of our Jollof rice, we source only the freshest ingredients from trusted 
+            local farmers — because quality begins long before it reaches your plate.
+          </p>
+
+          <ul class="about__highlights">
+            <li class="about__highlight">
+              <span class="about__highlight-icon"><i data-lucide="leaf"></i></span>
+              <div>
+                <strong>Farm-Fresh Ingredients</strong>
+                <p>Sourced daily from local farmers and trusted suppliers.</p>
+              </div>
+            </li>
+            <li class="about__highlight">
+              <span class="about__highlight-icon"><i data-lucide="award"></i></span>
+              <div>
+                <strong>Award-Winning Kitchen</strong>
+                <p>Recognised for culinary excellence three years running.</p>
+              </div>
+            </li>
+            <li class="about__highlight">
+              <span class="about__highlight-icon"><i data-lucide="heart"></i></span>
+              <div>
+                <strong>Made with Love</strong>
+                <p>Every recipe carries the warmth of authentic home cooking.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SIGNATURE DISHES SECTION
+    ============================================================ -->
+    <section class="dishes section section--dark" id="dishes" aria-label="Signature dishes">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__eyebrow">Chef's Selection</p>
+          <h2 class="section__title">Our Signature Dishes</h2>
+          <p class="section__subtitle">
+            Handpicked by our head chef — these iconic plates define the Àdùn experience.
+          </p>
+        </div>
+
+        <div class="dishes__grid">
+
+          <!-- Card 1 -->
+          <article class="dish-card reveal">
+            <div class="dish-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600&auto=format&fit=crop&q=80"
+                alt="Jollof Rice with Grilled Chicken"
+                class="dish-card__img"
+              />
+              <span class="dish-card__badge">Bestseller</span>
+            </div>
+            <div class="dish-card__body">
+              <h3 class="dish-card__name">Jollof Rice &amp; Grilled Chicken</h3>
+              <p class="dish-card__desc">
+                Party-style Jollof rice infused with slow-cooked tomato base, served alongside 
+                smoky, perfectly seasoned grilled chicken thighs and a side of fried plantain.
+              </p>
+              <a href="#reservation" class="dish-card__cta">Reserve &amp; Taste</a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="dish-card reveal reveal--delay-1">
+            <div class="dish-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600&auto=format&fit=crop&q=80"
+                alt="Coconut Rice with Beef and Dodo"
+                class="dish-card__img"
+              />
+              <span class="dish-card__badge dish-card__badge--new">Chef's Pick</span>
+            </div>
+            <div class="dish-card__body">
+              <h3 class="dish-card__name">Coconut Rice, Beef &amp; Dodo</h3>
+              <p class="dish-card__desc">
+                Fragrant long-grain rice cooked in rich coconut milk, topped with tender braised 
+                beef stew and golden, caramelised fried plantain (dodo).
+              </p>
+              <a href="#reservation" class="dish-card__cta">Reserve &amp; Taste</a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="dish-card reveal reveal--delay-2">
+            <div class="dish-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&auto=format&fit=crop&q=80"
+                alt="Ofada Rice with Sauce"
+                class="dish-card__img"
+              />
+            </div>
+            <div class="dish-card__body">
+              <h3 class="dish-card__name">Ofada Rice with Sauce</h3>
+              <p class="dish-card__desc">
+                Heritage unpolished Ofada rice paired with our signature spicy ayamase sauce — 
+                a bold, complex blend of green peppers, assorted meats, and palm oil.
+              </p>
+              <a href="#reservation" class="dish-card__cta">Reserve &amp; Taste</a>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="dish-card reveal reveal--delay-3">
+            <div class="dish-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600&auto=format&fit=crop&q=80"
+                alt="Shawarma Special"
+                class="dish-card__img"
+              />
+              <span class="dish-card__badge dish-card__badge--spicy">🔥 Spicy Option</span>
+            </div>
+            <div class="dish-card__body">
+              <h3 class="dish-card__name">Shawarma Special</h3>
+              <p class="dish-card__desc">
+                Warm flatbread loaded with marinated grilled chicken or beef, fresh vegetables, 
+                garlic sauce, and our house-blend shawarma seasoning — bold and satisfying.
+              </p>
+              <a href="#reservation" class="dish-card__cta">Reserve &amp; Taste</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MENU SECTION (Display Only)
+    ============================================================ -->
+    <section class="menu section" id="menu" aria-label="Full menu">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__eyebrow">Our Menu</p>
+          <h2 class="section__title">Explore Our Kitchen</h2>
+          <p class="section__subtitle">
+            A curated selection of beloved classics and bold new favourites.
+          </p>
+        </div>
+
+        <!-- Menu filter tabs -->
+        <div class="menu__tabs reveal" role="tablist">
+          <button class="menu__tab menu__tab--active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="menu__tab" data-filter="rice" role="tab" aria-selected="false">Rice</button>
+          <button class="menu__tab" data-filter="protein" role="tab" aria-selected="false">Protein</button>
+          <button class="menu__tab" data-filter="snacks" role="tab" aria-selected="false">Snacks &amp; More</button>
+        </div>
+
+        <div class="menu__grid">
+
+          <!-- Fried Rice -->
+          <article class="menu-card reveal" data-category="rice">
+            <div class="menu-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=500&auto=format&fit=crop&q=80" alt="Fried Rice" class="menu-card__img" />
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Fried Rice</h3>
+              <p class="menu-card__desc">Wok-style fried rice with seasonal vegetables, served with chicken or beef and fried plantain (dodo).</p>
+            </div>
+          </article>
+
+          <!-- Jollof Rice -->
+          <article class="menu-card reveal reveal--delay-1" data-category="rice">
+            <div class="menu-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=500&auto=format&fit=crop&q=80" alt="Jollof Rice" class="menu-card__img" />
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Jollof Rice</h3>
+              <p class="menu-card__desc">Classic tomato Jollof with your choice of chicken or beef, served with dodo on the side.</p>
+            </div>
+          </article>
+
+          <!-- Ofada Rice -->
+          <article class="menu-card reveal reveal--delay-2" data-category="rice">
+            <div class="menu-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=500&auto=format&fit=crop&q=80" alt="Ofada Rice" class="menu-card__img" />
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Ofada Rice</h3>
+              <p class="menu-card__desc">Heritage unpolished Ofada rice with rich ayamase sauce and assorted meats.</p>
+            </div>
+          </article>
+
+          <!-- Coconut Rice -->
+          <article class="menu-card reveal" data-category="rice">
+            <div class="menu-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&auto=format&fit=crop&q=80" alt="Coconut Rice" class="menu-card__img" />
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Coconut Rice</h3>
+              <p class="menu-card__desc">Aromatic rice slow-cooked in coconut milk — a tropical delight with stew or dodo.</p>
+            </div>
+          </article>
+
+          <!-- Grilled Chicken -->
+          <article class="menu-card reveal reveal--delay-1" data-category="protein">
+            <div class="menu-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?w=500&auto=format&fit=crop&q=80" alt="Grilled Chicken" class="menu-card__img" />
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Grilled Chicken</h3>
+              <p class="menu-card__desc">Whole or half chicken marinated overnight in aromatic spices, charcoal-grilled to perfection.</p>
+            </div>
+          </article>
+
+          <!-- Pizza -->
+          <article class="menu-card reveal reveal--delay-2" data-category="snacks">
+            <div class="menu-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&auto=format&fit=crop&q=80" alt="Pizza" class="menu-card__img" />
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Pizza</h3>
+              <p class="menu-card__desc">Stone-baked pizza with hand-pulled mozzarella, premium toppings, and our house tomato base.</p>
+            </div>
+          </article>
+
+          <!-- Shawarma -->
+          <article class="menu-card reveal" data-category="snacks">
+            <div class="menu-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=500&auto=format&fit=crop&q=80" alt="Shawarma" class="menu-card__img" />
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Shawarma</h3>
+              <p class="menu-card__desc">Grilled chicken or beef in warm flatbread with garlic sauce, vegetables and house seasoning.</p>
+            </div>
+          </article>
+
+          <!-- Pepper Soup -->
+          <article class="menu-card reveal reveal--delay-1" data-category="protein">
+            <div class="menu-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&auto=format&fit=crop&q=80" alt="Pepper Soup" class="menu-card__img" />
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Pepper Soup</h3>
+              <p class="menu-card__desc">A fiery, aromatic broth with assorted fish or goat meat — deeply warming and flavourful.</p>
+            </div>
+          </article>
+
+          <!-- Spaghetti -->
+          <article class="menu-card reveal reveal--delay-2" data-category="snacks">
+            <div class="menu-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?w=500&auto=format&fit=crop&q=80" alt="Spaghetti" class="menu-card__img" />
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Spaghetti</h3>
+              <p class="menu-card__desc">Nigerian-style spaghetti cooked in a rich tomato and pepper sauce with chicken or beef.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WHY CHOOSE US
+    ============================================================ -->
+    <section class="why section section--dark" id="why" aria-label="Why choose us">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__eyebrow">Why Àdùn</p>
+          <h2 class="section__title">The Àdùn Difference</h2>
+        </div>
+
+        <div class="why__grid">
+
+          <div class="why-card reveal">
+            <div class="why-card__icon"><i data-lucide="sprout"></i></div>
+            <h3 class="why-card__title">Fresh Ingredients</h3>
+            <p class="why-card__text">
+              We source produce daily from local farms, ensuring peak freshness in every ingredient that enters our kitchen.
+            </p>
+          </div>
+
+          <div class="why-card reveal reveal--delay-1">
+            <div class="why-card__icon"><i data-lucide="flame"></i></div>
+            <h3 class="why-card__title">Delicious Meals</h3>
+            <p class="why-card__text">
+              Bold, authentic flavours crafted by passionate chefs who have mastered the art of Nigerian and continental cuisine.
+            </p>
+          </div>
+
+          <div class="why-card reveal reveal--delay-2">
+            <div class="why-card__icon"><i data-lucide="armchair"></i></div>
+            <h3 class="why-card__title">Cozy Atmosphere</h3>
+            <p class="why-card__text">
+              Warm lighting, comfortable seating, and elegant décor combine to create a dining space that feels like home — elevated.
+            </p>
+          </div>
+
+          <div class="why-card reveal reveal--delay-3">
+            <div class="why-card__icon"><i data-lucide="zap"></i></div>
+            <h3 class="why-card__title">Fast, Friendly Service</h3>
+            <p class="why-card__text">
+              Our attentive, well-trained staff ensure your dining experience is seamless, warm, and utterly memorable.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXPERIENCE SECTION (split layout)
+    ============================================================ -->
+    <section class="experience section" id="experience" aria-label="Dining experience">
+      <div class="container experience__grid">
+
+        <div class="experience__image-col reveal">
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+            alt="Àdùn Kitchen dining room ambience"
+            class="experience__img"
+          />
+          <div class="experience__img-accent" aria-hidden="true"></div>
+        </div>
+
+        <div class="experience__content reveal reveal--delay-1">
+          <p class="section__eyebrow">The Experience</p>
+          <h2 class="section__title">
+            More Than a Meal —<br/><em>A Moment to Savour</em>
+          </h2>
+          <p class="experience__text">
+            Step into Àdùn Kitchen and leave the rush of the city behind. Our dining room is designed 
+            for comfort — soft lighting, warm earthy tones, and the gentle hum of good conversation filling the air.
+          </p>
+          <p class="experience__text">
+            Whether you're celebrating a milestone, catching up with family, or enjoying a quiet dinner for two, 
+            our team is dedicated to making every visit feel special. We don't just serve food — we curate memories.
+          </p>
+
+          <ul class="experience__list">
+            <li><i data-lucide="check-circle-2"></i> Comfortable, elegant dining spaces</li>
+            <li><i data-lucide="check-circle-2"></i> Warm, attentive service from a passionate team</li>
+            <li><i data-lucide="check-circle-2"></i> Perfect for family gatherings and celebrations</li>
+            <li><i data-lucide="check-circle-2"></i> Private dining rooms available on request</li>
+          </ul>
+
+          <a href="#reservation" class="btn btn--primary">
+            <i data-lucide="calendar-days"></i> Book a Table
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         OPENING HOURS
+    ============================================================ -->
+    <section class="hours section section--dark" id="hours" aria-label="Opening hours">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__eyebrow">We're Open</p>
+          <h2 class="section__title">Opening Hours</h2>
+          <p class="section__subtitle">Come dine with us. We look forward to welcoming you.</p>
+        </div>
+
+        <div class="hours__card reveal">
+          <div class="hours__grid">
+            <div class="hours__row">
+              <span class="hours__days">Monday – Friday</span>
+              <span class="hours__divider" aria-hidden="true"></span>
+              <span class="hours__time">9:00 AM – 10:00 PM</span>
+              <span class="hours__status hours__status--open">Open</span>
+            </div>
+            <div class="hours__row">
+              <span class="hours__days">Saturday</span>
+              <span class="hours__divider" aria-hidden="true"></span>
+              <span class="hours__time">10:00 AM – 11:30 PM</span>
+              <span class="hours__status hours__status--open">Open</span>
+            </div>
+            <div class="hours__row">
+              <span class="hours__days">Sunday</span>
+              <span class="hours__divider" aria-hidden="true"></span>
+              <span class="hours__time">12:00 PM – 9:00 PM</span>
+              <span class="hours__status hours__status--open">Open</span>
+            </div>
+          </div>
+
+          <div class="hours__note">
+            <i data-lucide="info"></i>
+            <p>Last reservations are accepted 1 hour before closing. Kitchen closes 30 minutes before.</p>
+          </div>
+
+          <a href="#reservation" class="btn btn--primary hours__btn">
+            <i data-lucide="calendar-check"></i> Reserve Your Table Now
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         RESERVATION SECTION
+    ============================================================ -->
+    <section class="reservation section" id="reservation" aria-label="Book a table">
+      <div class="container reservation__grid">
+
+        <div class="reservation__info reveal">
+          <p class="section__eyebrow">Book a Table</p>
+          <h2 class="section__title">Make a Reservation</h2>
+          <p class="reservation__text">
+            Reserve your table at Àdùn Kitchen and let us craft an unforgettable dining experience for you. 
+            We recommend booking in advance, especially on weekends.
+          </p>
+
+          <ul class="reservation__details">
+            <li>
+              <i data-lucide="map-pin"></i>
+              <span>14 Victoria Island Boulevard, Lagos, Nigeria</span>
+            </li>
+            <li>
+              <i data-lucide="phone"></i>
+              <span>+234 801 234 5678</span>
+            </li>
+            <li>
+              <i data-lucide="mail"></i>
+              <span>reservations@adunkitchen.com</span>
+            </li>
+            <li>
+              <i data-lucide="clock"></i>
+              <span>Mon–Fri: 9AM–10PM &nbsp;|&nbsp; Sat: 10AM–11:30PM &nbsp;|&nbsp; Sun: 12PM–9PM</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Reservation Form -->
+        <div class="reservation__form-wrap reveal reveal--delay-1">
+          <form class="reservation__form" id="reservation-form" novalidate>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="res-name" class="form__label">Full Name</label>
+                <input type="text" id="res-name" name="name" class="form__input" placeholder="Your full name" required />
+              </div>
+              <div class="form__group">
+                <label for="res-phone" class="form__label">Phone Number</label>
+                <input type="tel" id="res-phone" name="phone" class="form__input" placeholder="+234 800 000 0000" required />
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="res-email" class="form__label">Email Address</label>
+              <input type="email" id="res-email" name="email" class="form__input" placeholder="your@email.com" required />
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="res-guests" class="form__label">Number of Guests</label>
+                <select id="res-guests" name="guests" class="form__input form__select" required>
+                  <option value="" disabled selected>Select guests</option>
+                  <option value="1">1 Guest</option>
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="7+">7+ Guests</option>
+                </select>
+              </div>
+              <div class="form__group">
+                <label for="res-date" class="form__label">Preferred Date</label>
+                <input type="date" id="res-date" name="date" class="form__input" required />
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="res-time" class="form__label">Preferred Time</label>
+              <select id="res-time" name="time" class="form__input form__select" required>
+                <option value="" disabled selected>Select a time</option>
+                <option>9:00 AM</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM</option>
+                <option>1:00 PM</option>
+                <option>2:00 PM</option>
+                <option>3:00 PM</option>
+                <option>4:00 PM</option>
+                <option>5:00 PM</option>
+                <option>6:00 PM</option>
+                <option>7:00 PM</option>
+                <option>8:00 PM</option>
+                <option>9:00 PM</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label for="res-message" class="form__label">Special Requests <span class="form__optional">(optional)</span></label>
+              <textarea id="res-message" name="message" class="form__input form__textarea" placeholder="Dietary requirements, special occasions, seating preferences…" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              <i data-lucide="calendar-check"></i> Confirm Reservation
+            </button>
+          </form>
+
+          <!-- Success message (hidden by default) -->
+          <div class="form__success" id="form-success" aria-live="polite" hidden>
+            <i data-lucide="check-circle-2"></i>
+            <h3>Reservation Received!</h3>
+            <p>Thank you! We'll confirm your table within 24 hours via email or phone.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS
+    ============================================================ -->
+    <section class="testimonials section section--dark" id="testimonials" aria-label="Customer testimonials">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__eyebrow">What Our Guests Say</p>
+          <h2 class="section__title">Voices from Our Table</h2>
+        </div>
+
+        <div class="testimonials__grid">
+
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-card__text">
+              "The Jollof Rice here is simply the best I've ever had. The smoky flavour is unmatched, 
+              and the grilled chicken was perfectly tender. Àdùn Kitchen is now my go-to dining spot in Lagos."
+            </p>
+            <footer class="testimonial-card__footer">
+              <div class="testimonial-card__avatar">AB</div>
+              <div>
+                <cite class="testimonial-card__name">Adaeze Bright</cite>
+                <span class="testimonial-card__role">Food Blogger, Lagos</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal reveal--delay-1">
+            <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-card__text">
+              "We hosted our anniversary dinner here and it was magical. The ambience, the service, 
+              the food — everything was five-star. Our waiter Emeka was exceptional. We'll be back!"
+            </p>
+            <footer class="testimonial-card__footer">
+              <div class="testimonial-card__avatar">TK</div>
+              <div>
+                <cite class="testimonial-card__name">Tosin & Kemi Adeyemi</cite>
+                <span class="testimonial-card__role">Regular Guests</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal reveal--delay-2">
+            <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-card__text">
+              "As a Nigerian living abroad, I always make Àdùn Kitchen my first stop when I visit Lagos. 
+              The Ofada Rice with sauce is an experience unlike any other — rich, bold, and deeply nostalgic."
+            </p>
+            <footer class="testimonial-card__footer">
+              <div class="testimonial-card__avatar">CO</div>
+              <div>
+                <cite class="testimonial-card__name">Chidi Okafor</cite>
+                <span class="testimonial-card__role">Returning Visitor, London</span>
+              </div>
+            </footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LOCATION & CONTACT
+    ============================================================ -->
+    <section class="contact section" id="contact" aria-label="Location and contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__eyebrow">Find Us</p>
+          <h2 class="section__title">Location &amp; Contact</h2>
+        </div>
+
+        <div class="contact__grid">
+
+          <div class="contact__info reveal">
+            <ul class="contact__list">
+              <li class="contact__item">
+                <span class="contact__icon"><i data-lucide="map-pin"></i></span>
+                <div>
+                  <strong>Address</strong>
+                  <p>14 Victoria Island Boulevard<br/>Lagos Island, Lagos, Nigeria</p>
+                </div>
+              </li>
+              <li class="contact__item">
+                <span class="contact__icon"><i data-lucide="phone"></i></span>
+                <div>
+                  <strong>Phone</strong>
+                  <p><a href="tel:+2348012345678">+234 801 234 5678</a></p>
+                  <p><a href="tel:+2348098765432">+234 809 876 5432</a></p>
+                </div>
+              </li>
+              <li class="contact__item">
+                <span class="contact__icon"><i data-lucide="mail"></i></span>
+                <div>
+                  <strong>Email</strong>
+                  <p><a href="mailto:hello@adunkitchen.com">hello@adunkitchen.com</a></p>
+                  <p><a href="mailto:reservations@adunkitchen.com">reservations@adunkitchen.com</a></p>
+                </div>
+              </li>
+              <li class="contact__item">
+                <span class="contact__icon"><i data-lucide="clock"></i></span>
+                <div>
+                  <strong>Hours</strong>
+                  <p>Mon–Fri: 9:00 AM – 10:00 PM</p>
+                  <p>Saturday: 10:00 AM – 11:30 PM</p>
+                  <p>Sunday: 12:00 PM – 9:00 PM</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Google Map placeholder — replace iframe src with actual embed URL -->
+          <div class="contact__map reveal reveal--delay-1">
+            <div class="map__placeholder">
+              <div class="map__placeholder-inner">
+                <i data-lucide="map"></i>
+                <p>Map Placeholder</p>
+                <span>Replace with Google Maps embed</span>
+              </div>
+              <!--
+                TO ADD REAL MAP: Replace the div above with:
+                <iframe
+                  src="YOUR_GOOGLE_MAPS_EMBED_URL"
+                  width="100%"
+                  height="100%"
+                  style="border:0;"
+                  allowfullscreen
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  title="Àdùn Kitchen Location"
+                ></iframe>
+              -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" id="footer">
+    <div class="footer__top container">
+
+      <div class="footer__brand">
+        <a href="#hero" class="footer__logo">
+          <span class="nav__logo-icon">✦</span> Àdùn Kitchen
+        </a>
+        <p class="footer__tagline">Fine Nigerian Dining since 2015.<br/>Where every bite tells a story.</p>
+        <div class="footer__socials">
+          <a href="#" class="footer__social" aria-label="Instagram">
+            <i data-lucide="instagram"></i>
+          </a>
+          <a href="#" class="footer__social" aria-label="Facebook">
+            <i data-lucide="facebook"></i>
+          </a>
+          <a href="#" class="footer__social" aria-label="Twitter/X">
+            <i data-lucide="twitter"></i>
+          </a>
+          <a href="#" class="footer__social" aria-label="TikTok">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">Navigation</h4>
+        <ul class="footer__nav">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#dishes">Signature Dishes</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#reservation">Reservations</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">Opening Hours</h4>
+        <ul class="footer__hours">
+          <li>
+            <span>Mon – Fri</span>
+            <span>9:00 AM – 10:00 PM</span>
+          </li>
+          <li>
+            <span>Saturday</span>
+            <span>10:00 AM – 11:30 PM</span>
+          </li>
+          <li>
+            <span>Sunday</span>
+            <span>12:00 PM – 9:00 PM</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">Book a Table</h4>
+        <p class="footer__book-text">Reserve your dining experience online or give us a call.</p>
+        <a href="#reservation" class="btn btn--primary btn--sm">Make a Reservation</a>
+        <p class="footer__phone"><i data-lucide="phone"></i> +234 801 234 5678</p>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom container">
+      <p class="footer__copy">&copy; <span id="current-year">2025</span> Àdùn Kitchen. All rights reserved.</p>
+      <p class="footer__legal">
+        <a href="#">Privacy Policy</a> &middot; <a href="#">Terms of Service</a>
+      </p>
+    </div>
+  </footer>
+
+ <!-- Back to top button -->
+   <!-- <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i data-lucide="arrow-up"></i>
+  </button> -->
+
+  <script src="index.js"></script>
+</body>
+</html>
